@@ -13,7 +13,11 @@ export const members: WeddingPartyMember[] = [
     position: "center 20%", thumbnailPosition: "center top",
     bio: "I’ve been friends with Matt for about a quarter century now. Few people have had more of an impact on my philosophy and personality. Though we look nothing alike, people in high school would often call us by the other’s name. I am lucky to have grown up in the same town as such a great guy. A testament to how great of a friend and connector Matt is, I now consider many of the Hokies he went to college with among my closest friends as well even though I went to school over 300 miles away in Philadelphia. I appreciate him bringing a woman as amazing as Sara into my life too. Looking forward to many good times ahead with Mr. and Mrs. Fishman!"
   },
-  { name: "Elana Sacher", role: "Maid of Honor" },
+  { name: "Elana Sacher", role: "Maid of Honor",
+    image: "/images/wedding-party/elana-sacher.jpg",
+    position: "center 20%", thumbnailPosition: "center 30%",
+    bio: "Elana is Sara’s big sister and has had the pleasure of knowing her for literally her entire life. From growing up together to watching Sara find her perfect match in Matt, it’s been so special to see her sister enter this next chapter. Elana couldn’t be happier to officially welcome Matt to the family and is excited for all the new family adventures, holidays, and memories still to come."
+  },
   { name: "Maya Mohindroo", role: "Maid of Honor" },
   { name: "Jeremy Kaye", role: "Groomsman",
     image: "/images/wedding-party/jeremy-kaye.jpg",
