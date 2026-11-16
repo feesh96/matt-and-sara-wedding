@@ -58,6 +58,10 @@ export const members: WeddingPartyMember[] = [
   { name: "Karlee Parker", role: "Bridesmaid",
     bio: "Karlee and Sara’s friendship has been years in the making, with their paths first crossing in high school, again in college, and finally in NYC when they became roommates and besties. Having known Matt since college as well, Karlee likes to think she played a small role in bringing these two together (but she won’t take too much credit 😉). Having had a front-row seat to all of Sara’s eras, Karlee couldn’t be more excited to celebrate her favorite one yet. Here’s to the Fishmans!"
   },
-  { name: "Tiffany Javid", role: "Bridesmaid" },
+  { name: "Tiffany Javid", role: "Bridesmaid",
+    image: "/images/wedding-party/tiffany-javid.png",
+    position: "center 20%", thumbnailPosition: "center top",
+    bio: "Tiffany and Sara met in elementary school and became fast friends. Lucky enough to live in the same neighborhood growing up, they spent most of their time yapping on the bus, playing in the creek, and walking around aimlessly in shopping centers or wherever else they could find to kill time as weirdo pre-teens. When Sara met Matt, you could tell there was something so special about the way they loved one another. It’s been so wonderful to see two beautiful souls together who complement each other perfectly. Cheers to Sara and Matt!"
+  },
   { name: "Mikaela Osinaga", role: "Bridesmaid" },
 ];
