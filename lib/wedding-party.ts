@@ -24,7 +24,11 @@ export const members: WeddingPartyMember[] = [
     position: "center 20%", thumbnailPosition: "center top",
     bio: "Jeremy is Matt's brother-in-law, but he's never seen him as anything other than a brother. As dad to Charlie and Benny, Jeremy's had a front-row seat to Uncle Matt and Auntie Rara's love story as it's grown, and he couldn't be more excited to stand next to them on their big day."
   },
-  { name: "Max Sacher", role: "Groomsman" },
+  { name: "Max Sacher", role: "Groomsman",
+    image: "/images/wedding-party/max-sacher.png",
+    position: "center 20%", thumbnailPosition: "center 30%",
+    bio: "As Sara's brother, I've always wished for her to find a great partner that matches her kind heart, bubbly personality, and selfless nature. As I've watched Matt's relationship with my sister grow over the past few years, I can confirm that my soon to be brother-in-law is exactly what I hoped my sister would find, and I am so excited to soon call him family."
+  },
   { name: "Myles Cobb", role: "Groomsman",
     image: "/images/wedding-party/myles-cobb.jpg",
     position: "center 20%", thumbnailPosition: "center top",
