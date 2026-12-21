@@ -2,10 +2,17 @@
 
 import { useId, useState, type CSSProperties, type ReactNode } from "react";
 
+type HotelParking = {
+  hotel: string;
+  beforeRate: string;
+  rate: string;
+  afterRate: string;
+};
+
 type TravelDirection = {
   mode: "plane" | "train" | "car";
   title: string;
-  paragraphs: readonly string[];
+  paragraphs: readonly (string | HotelParking)[];
 };
 
 function TravelIcon({ mode }: { mode: TravelDirection["mode"] }) {
@@ -72,8 +79,13 @@ export function TravelCards({ directions }: { directions: readonly TravelDirecti
               <span className="travelCardReveal" aria-hidden={!isActive}>
                 <span className="travelCardBodyClip">
                   <span className="travelCardBody" id={bodyId}>
-                    {paragraphs.map((paragraph) => (
+                    {paragraphs.map((paragraph) => typeof paragraph === "string" ? (
                       <span className="travelCardParagraph" key={paragraph}>{paragraph}</span>
+                    ) : (
+                      <span className="travelCardParagraph" key={paragraph.hotel}>
+                        <strong className="travelHotelName">{paragraph.hotel}</strong>
+                        {paragraph.beforeRate}<strong className="travelParkingRate">{paragraph.rate}</strong>{paragraph.afterRate}
+                      </span>
                     ))}
                   </span>
                 </span>

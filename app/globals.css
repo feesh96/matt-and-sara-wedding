@@ -655,6 +655,23 @@ button.weddingPartyTrigger { cursor: pointer; }
   display: block;
 }
 
+@font-face {
+  font-family: "Travel Hotel";
+  src: url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+.travelHotelName {
+  display: block;
+  font-family: "Travel Hotel", "Cormorant Garamond", serif;
+  font-weight: 700;
+}
+
+.travelParkingRate {
+  font-weight: 400;
+}
+
 .travelCardParagraph + .travelCardParagraph {
   margin-top: 1em;
 }

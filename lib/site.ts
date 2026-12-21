@@ -105,8 +105,20 @@ export const site = {
         mode: "car",
         title: "By Car",
         paragraphs: [
-          "If you chose to drive in for the weekend, Princeton has many parking garages that are within walking distance of each hotel block and offer overnight parking.",
-          "There is also parking at the venue if you are just driving in for the ceremony and reception.",
+          "If you’re driving in for the weekend, both hotels offer discounted parking for guests staying in our room blocks.",
+          {
+            hotel: "The Nassau Inn",
+            beforeRate: "Parking is available for ",
+            rate: "$18 per car per night",
+            afterRate: " at either the Hulfish Street Garage (11 Hulfish Street) or the Chambers Street Garage (25 Chambers Street). Simply add parking to your reservation at check-in. Be sure to book your room at least 30 days before arrival to receive the discount.",
+          },
+          {
+            hotel: "The Graduate Princeton",
+            beforeRate: "Valet parking is available at the hotel (10 Chambers Street) for ",
+            rate: "$35 plus tax per car per day",
+            afterRate: ". If you’re driving a vehicle other than a sedan, please check with the hotel in advance.",
+          },
+          "If you’re just driving in for the ceremony and reception, parking is also available at TPC Jasna Polana.",
         ],
       },
     ],
